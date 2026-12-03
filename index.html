@@ -8,6 +8,8 @@
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="style.css">
   <style>
+    .android-availability { display: flex; flex-direction: column; }
+    .android-availability .coming-soon { flex: 1; display: grid; place-items: center; text-align: center; margin: 0; padding: 16px 0; }
     .beta-request { display: grid; gap: 10px; margin-top: 16px; }
     .beta-request label { font-weight: 700; }
     .beta-request input { box-sizing: border-box; width: 100%; padding: 12px; font: inherit; border: 1px solid var(--navy); border-radius: 10px; }
@@ -109,12 +111,12 @@
           </form>
           <noscript><p><a href="mailto:mebonku@icloud.com?subject=WynBinDay%20TestFlight%20request">Email a TestFlight request</a></p></noscript>
         </article>
-        <article>
+        <article class="android-availability">
           <div class="store-heading">
             <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#146649"/><path d="M17 12a1 1 0 0 1 1.5-.9l19 12a1 1 0 0 1 0 1.8l-19 12A1 1 0 0 1 17 36z" fill="#fff7e8"/></svg>
             <h3>Google Play <span>Android</span></h3>
           </div>
-          <p>Coming soon to Google Play.</p>
+          <p class="coming-soon">Coming soon to Google Play.</p>
         </article>
       </div>
     </section>
