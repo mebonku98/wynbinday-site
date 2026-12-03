@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="WynBinDay puts Wyndham bin collection dates, bin colours and optional reminders on your phone.">
+  <title>WynBinDay — Wyndham bin day at a glance</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg class="device-masks" aria-hidden="true" width="0" height="0">
+    <defs>
+      <clipPath id="iphone-app-frame" clipPathUnits="objectBoundingBox"><path d="M .28 .016 H .718 C .84 .016 .926 .047 .926 .112 V .292 H .934 V .399 H .926 V .859 C .926 .929 .841 .974 .718 .974 H .281 C .153 .974 .087 .929 .087 .859 V .314 H .076 V .262 H .087 V .218 H .076 V .184 H .087 V .112 C .087 .047 .154 .016 .28 .016 Z"/></clipPath>
+      <clipPath id="iphone-address-frame" clipPathUnits="objectBoundingBox"><path d="M .28 .015 H .714 C .835 .015 .925 .047 .925 .113 V .294 H .934 V .403 H .925 V .873 C .925 .942 .837 .985 .715 .985 H .278 C .154 .985 .077 .942 .077 .873 V .324 H .066 V .267 H .077 V .217 H .066 V .184 H .077 V .113 C .077 .047 .155 .015 .28 .015 Z"/></clipPath>
+      <clipPath id="android-app-frame" clipPathUnits="objectBoundingBox"><path d="M .254 .002 H .762 C .853 .002 .927 .036 .927 .088 V .271 H .937 V .433 H .927 V .911 C .927 .963 .855 .998 .762 .998 H .254 C .161 .998 .088 .963 .088 .911 V .088 C .088 .036 .161 .002 .254 .002 Z"/></clipPath>
+      <clipPath id="android-address-frame" clipPathUnits="objectBoundingBox"><path d="M .231 .001 H .793 C .892 .001 .963 .038 .963 .098 V .257 H .975 V .423 H .963 V .901 C .963 .958 .891 .995 .793 .995 H .231 C .132 .995 .054 .958 .054 .901 V .098 C .054 .038 .132 .001 .231 .001 Z"/></clipPath>
+    </defs>
+  </svg>
+  <header class="wrap top">
+    <a class="brand" href="#"><img src="assets/icon.png" alt="" width="42" height="42"> WynBinDay</a>
+    <nav aria-label="Main navigation"><a href="#preview">App preview</a><a href="#availability">Availability</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+  </header>
+  <main>
+    <section class="wrap hero">
+      <div>
+        <p class="eyebrow">FOR WYNDHAM RESIDENTS</p>
+        <h1>Bin night. <em>Green or yellow?</em></h1>
+        <p class="lede">Checking bin day online means finding the right page and looking up your address again. Set your address once in WynBinDay and see the day and bins on your home screen.</p>
+        <a class="primary" href="#availability">iPhone &amp; Android availability</a>
+      </div>
+      <fieldset class="widget-demo">
+        <legend>Try the home-screen preview</legend>
+        <input type="radio" name="week" id="green-week" checked>
+        <label for="green-week">Green bin week</label>
+        <input type="radio" name="week" id="yellow-week">
+        <label for="yellow-week">Yellow bin week</label>
+        <div class="hero-art green-week">
+        <figure><img src="assets/iphone-green.png" alt="WynBinDay widget displaying red and green bins"><figcaption>iPhone · Green bin week</figcaption></figure>
+        <figure><img src="assets/android-green.png" alt="WynBinDay widget displaying red and green bins"><figcaption>Android · Green bin week</figcaption></figure>
+        </div>
+        <div class="hero-art yellow-week">
+        <figure><img src="assets/iphone-yellow.png" alt="WynBinDay widget displaying red and yellow bins"><figcaption>iPhone · Yellow bin week</figcaption></figure>
+        <figure><img src="assets/android-yellow.png" alt="WynBinDay widget displaying red and yellow bins"><figcaption>Android · Yellow bin week</figcaption></figure>
+        </div>
+      </fieldset>
+    </section>
+    <section class="band" id="preview">
+      <div class="wrap preview">
+        <h2>From address lookup to a quick glance</h2>
+        <div class="comparisons">
+          <section aria-labelledby="address-screens">
+            <div class="step-copy">
+              <h3 id="address-screens">Pick your address</h3>
+              <p>Type your Wyndham street address and choose it from the list. You only need to do this once.</p>
+            </div>
+            <div class="gallery">
+              <figure><img class="device iphone-address" loading="lazy" src="assets/iphone-address.jpg" alt="Wyndham address search on iPhone with address details masked"><figcaption>iPhone address entry</figcaption></figure>
+              <figure><img class="device android-address" loading="lazy" src="assets/android-address.jpg" alt="Wyndham address search on Android with address details masked"><figcaption>Android address entry</figcaption></figure>
+            </div>
+          </section>
+          <section aria-labelledby="collection-screens">
+            <div class="step-copy">
+              <h3 id="collection-screens">See which bins go out next</h3>
+              <p>Open WynBinDay to see your next collection date and which bins to put out. Turn on the reminder if you’d like a nudge the night before.</p>
+            </div>
+            <div class="gallery">
+              <figure><img class="device iphone-app" loading="lazy" src="assets/iphone-app.jpg" alt="Collection date and colour-coded bin tiles in the iPhone app"><figcaption>iPhone app</figcaption></figure>
+              <figure><img class="device android-app" loading="lazy" src="assets/android-app.jpg" alt="Collection date and colour-coded bin tiles in the Android app"><figcaption>Android app</figcaption></figure>
+            </div>
+          </section>
+          <section aria-labelledby="widget-screens">
+            <div class="step-copy">
+              <h3 id="widget-screens">Check bin day from your home screen</h3>
+              <p>Add the WynBinDay widget, a small card that shows what goes out and when, without opening the app.</p>
+            </div>
+            <div class="gallery">
+              <figure><img class="device home-screen" loading="lazy" src="assets/iphone-widget.jpg" alt="WynBinDay widget showing red and green bins on the iPhone home screen"><figcaption>iPhone home screen</figcaption></figure>
+              <figure><img class="device home-screen" loading="lazy" src="assets/android-widget.jpg" alt="WynBinDay widget showing red and green bins on the Android home screen"><figcaption>Android home screen</figcaption></figure>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+    <section class="wrap launch" id="availability">
+      <div class="launch-heading">
+        <img src="assets/icon.png" width="64" height="64" alt="">
+        <h2>Find WynBinDay on your phone</h2>
+      </div>
+      <div class="platforms">
+        <article>
+          <div class="store-heading">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#195bb3"/><path d="M13 20h22l2 16H11zM19 20v-3a5 5 0 0 1 10 0v3" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/></svg>
+            <h3>App Store <span>iPhone</span></h3>
+          </div>
+          <p>App Store download details will appear here when the listing is ready.</p>
+        </article>
+        <article>
+          <div class="store-heading">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#146649"/><path d="M17 12a1 1 0 0 1 1.5-.9l19 12a1 1 0 0 1 0 1.8l-19 12A1 1 0 0 1 17 36z" fill="#fff7e8"/></svg>
+            <h3>Google Play <span>Android</span></h3>
+          </div>
+          <p>Android testers will be able to try the app through Google Play. Check back for sign-up details.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><strong>WynBinDay</strong><p>An independent app for Wyndham residents. Collection information comes from Wyndham City Council’s records. Screenshot dates are examples.</p><nav class="footer-links" aria-label="Footer navigation"><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a></nav></footer>
+</body>
+</html>
