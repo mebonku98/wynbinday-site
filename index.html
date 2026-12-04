@@ -10,11 +10,6 @@
   <style>
     .android-availability { display: flex; flex-direction: column; }
     .android-availability .coming-soon { flex: 1; display: grid; place-items: center; text-align: center; margin: 0; padding: 16px 0; }
-    .beta-request { display: grid; gap: 10px; margin-top: 16px; }
-    .beta-request label { font-weight: 700; }
-    .beta-request input { box-sizing: border-box; width: 100%; padding: 12px; font: inherit; border: 1px solid var(--navy); border-radius: 10px; }
-    .beta-request .primary { justify-self: start; border: 0; font: inherit; font-weight: 750; cursor: pointer; }
-    .beta-request small { color: var(--muted); }
   </style>
 </head>
 <body>
@@ -100,16 +95,10 @@
         <article>
           <div class="store-heading">
             <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#195bb3"/><path d="M13 20h22l2 16H11zM19 20v-3a5 5 0 0 1 10 0v3" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/></svg>
-            <h3>TestFlight <span>iPhone</span></h3>
+            <h3>App Store <span>iPhone</span></h3>
           </div>
-          <p>Want to try WynBinDay on iPhone? Request an invitation to the TestFlight beta.</p>
-          <form class="beta-request" id="beta-request" aria-label="Request TestFlight access">
-            <label for="tester-email">Email address for your invitation</label>
-            <input id="tester-email" type="email" autocomplete="email" required aria-describedby="beta-email-help">
-            <button class="primary" type="submit">Request TestFlight access</button>
-            <small id="beta-email-help">This opens an email draft for you to send. Invitations are sent separately.</small>
-          </form>
-          <noscript><p><a href="mailto:mebonku@icloud.com?subject=WynBinDay%20TestFlight%20request">Email a TestFlight request</a></p></noscript>
+          <p>WynBinDay is available on the Australian App Store.</p>
+          <p><a class="primary" href="https://apps.apple.com/au/app/wynbinday/id6842285143">Download on the App Store</a></p>
         </article>
         <article class="android-availability">
           <div class="store-heading">
@@ -122,14 +111,5 @@
     </section>
   </main>
   <footer class="wrap"><strong>WynBinDay</strong><p>An independent app for Wyndham residents. Collection information comes from Wyndham City Council’s records. Screenshot dates are examples.</p><nav class="footer-links" aria-label="Footer navigation"><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a></nav></footer>
-  <script>
-    document.getElementById('beta-request').addEventListener('submit', (event) => {
-      event.preventDefault();
-      const email = document.getElementById('tester-email').value.trim();
-      const subject = encodeURIComponent('WynBinDay TestFlight request');
-      const body = encodeURIComponent('Hi, I’d like to try WynBinDay on iPhone.\n\nPlease send the TestFlight invitation to: ' + email);
-      window.location.href = 'mailto:mebonku@icloud.com?subject=' + subject + '&body=' + body;
-    });
-  </script>
 </body>
 </html>
