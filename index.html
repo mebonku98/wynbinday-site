@@ -8,6 +8,12 @@
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="style.css">
   <style>
+    .portfolio-nav { padding-top: 14px; }
+    .portfolio-link { display: inline-flex; align-items: center; gap: 12px; padding: 7px 14px; border: 1px solid rgba(31, 78, 111, .16); border-radius: 999px; color: #193957; background: #fffdf7; font-weight: 700; text-decoration: none; }
+    .portfolio-link:hover { background: #e5f6ff; }
+    .portfolio-mark { font-size: 1.45rem; font-weight: 800; letter-spacing: -.08em; }
+    .portfolio-mark span { color: #ef8c7f; }
+    .platforms .app-store-download { margin-top: 24px; text-align: center; }
     .android-availability { display: flex; flex-direction: column; }
     .android-availability .coming-soon { flex: 1; display: grid; place-items: center; text-align: center; margin: 0; padding: 16px 0; }
   </style>
@@ -21,6 +27,12 @@
       <clipPath id="android-address-frame" clipPathUnits="objectBoundingBox"><path d="M .231 .001 H .793 C .892 .001 .963 .038 .963 .098 V .257 H .975 V .423 H .963 V .901 C .963 .958 .891 .995 .793 .995 H .231 C .132 .995 .054 .958 .054 .901 V .098 C .054 .038 .132 .001 .231 .001 Z"/></clipPath>
     </defs>
   </svg>
+  <div class="wrap portfolio-nav">
+    <a class="portfolio-link" href="https://theankitaghosh.com/">
+      <span class="portfolio-mark" aria-hidden="true">AG<span>.</span></span>
+      <span>Developer portfolio</span>
+    </a>
+  </div>
   <header class="wrap top">
     <a class="brand" href="#"><img src="assets/icon.png" alt="" width="42" height="42"> WynBinDay</a>
     <nav aria-label="Main navigation"><a href="#preview">App preview</a><a href="#availability">Availability</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
@@ -98,7 +110,7 @@
             <h3>App Store <span>iPhone</span></h3>
           </div>
           <p>WynBinDay is available on the Australian App Store.</p>
-          <p><a class="primary" href="https://apps.apple.com/au/app/wynbinday/id6842285143">Download on the App Store</a></p>
+          <p class="app-store-download"><a class="primary" href="https://apps.apple.com/au/app/wynbinday/id6842285143">Download on the App Store</a></p>
         </article>
         <article class="android-availability">
           <div class="store-heading">
