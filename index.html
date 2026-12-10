@@ -21,7 +21,7 @@
     .android-signup summary::-webkit-details-marker { display: none; }
     .android-signup form { display: grid; gap: 10px; margin-top: 16px; }
     .android-signup input { width: 100%; box-sizing: border-box; padding: 10px; border-radius: 10px; border: 1px solid var(--navy); font: inherit; }
-    .android-signup button { justify-self: start; border: 0; cursor: pointer; font: inherit; font-weight: 750; }
+    .android-signup button { justify-self: center; border: 0; cursor: pointer; font: inherit; font-weight: 750; }
   </style>
 </head>
 <body>
@@ -123,19 +123,22 @@
             <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#146649"/><path d="M17 12a1 1 0 0 1 1.5-.9l19 12a1 1 0 0 1 0 1.8l-19 12A1 1 0 0 1 17 36z" fill="#fff7e8"/></svg>
             <h3>Google Play <span>Android</span></h3>
           </div>
-          <p class="coming-soon">The Android beta is in review on Google Play. Sign up below for an update when testing opens.</p>
+          <p class="coming-soon">Android beta testing is open in Australia. Help us try WynBinDay before its public launch.</p>
           <details class="android-signup">
-            <summary class="primary">Get Android updates</summary>
+            <summary class="primary">Become an Android tester</summary>
             <form id="android-signup" method="post">
-              <label for="android-email">Email address</label>
-              <input id="android-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+              <label for="android-email">Google Play email address</label>
+              <input id="android-email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="android-email-help" required>
+              <small id="android-email-help">Use the email you sign in to Google Play with. We’ll add you to the tester list and email you when access is ready.</small>
               <div hidden><label>Leave blank <input name="website" tabindex="-1" autocomplete="off"></label></div>
-              <small>We’ll email you when beta testing opens and when WynBinDay launches on Google Play. <a href="privacy.html#android-updates">Privacy policy</a></small>
-              <button class="primary" type="submit">Sign up for updates</button>
+              <small>By requesting access, you agree that we can use your email to enrol you in Google Play testing and send beta access and launch updates. <a href="privacy.html#android-updates">Privacy policy</a></small>
+              <button class="primary" type="submit">Request tester access</button>
               <p role="status" id="android-signup-status"></p>
             </form>
             <noscript><p>Enable JavaScript to submit your email.</p></noscript>
           </details>
+          <p class="app-store-download">Already added as a tester? <a href="https://play.google.com/apps/testing/com.ankitaghosh.wynbinday">Join the test on Google Play</a></p>
+          <p><small>Try address search, reminders and the home-screen widget. Send feedback to <a href="mailto:mebonku@icloud.com">mebonku@icloud.com</a>.</small></p>
         </article>
       </div>
     </section>
@@ -148,7 +151,7 @@
       event.preventDefault();
       const button = signup.querySelector('button');
       button.disabled = true;
-      signupStatus.textContent = 'Saving your signup…';
+      signupStatus.textContent = 'Saving your request…';
       try {
         const response = await fetch('https://theankitaghosh.com/api/wynbinday-android-signup/', {
           method: 'POST',
@@ -157,9 +160,9 @@
         });
         if (!response.ok) throw new Error('Signup failed');
         signup.reset();
-        signupStatus.textContent = 'You’re on the list for Android updates.';
+        signupStatus.textContent = 'Request received! We’ll email you when you’ve been added. Then use the Google Play link below with the same email to join and install.';
       } catch {
-        signupStatus.textContent = 'We couldn’t save your signup. Please try again.';
+        signupStatus.textContent = 'We couldn’t save your request. Please try again or contact mebonku@icloud.com.';
       } finally {
         button.disabled = false;
       }
